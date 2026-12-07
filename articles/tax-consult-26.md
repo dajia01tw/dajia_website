@@ -25,7 +25,7 @@ pinned: 1
     </tr>
     </thead>
     <tr>
-        <td width=200 rowspan="2" nowrap>一、免稅額</td>
+        <td width=200 rowspan="3" nowrap>一、免稅額</td>
         <td width=150>70歲以下</td>
         <td width=150>101,000元</td>
     </tr>
