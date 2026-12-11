@@ -33,6 +33,12 @@ author: 大佳稅務記帳士事務所
 - 特殊交易無法取得憑證
 - 法令允許以內部憑證替代的支出
 
+## 老闆們需要的範本
+
+1. <a href="/files/accounting-31-expense-proof-form.pdf" download> 支出證明單（PDF, 35kb）</a> 
+
+2. <a href="/files/accounting-31-expense-proof-form.doc" download> 支出證明單（WORD, 20kb）</a>
+
 ## 二、會計上的支出證明單與稅法上的支出證明單不同
 
 這是最容易被誤解的地方。
