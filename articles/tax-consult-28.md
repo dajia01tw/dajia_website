@@ -178,7 +178,7 @@ OpenAI 旗下的兩個法人實體皆已取得財政部核准，在符合條件�
   - 「不同意公布適用結果」（僅列名稱，需向廠商索取核准函）。
   - 申報前務必核對帳單（Invoice）上的英文法人全稱、付款日是否落在核准期間內，以及訂閱方案是否在核准範圍內。
 
-![財政部稅務入口網：核准淨利率及境內利潤貢獻程度與營業利潤免稅名單查詢](./tax-consult-28-approve-net-interest-rate-list-inquiry.jpg)
+![財政部稅務入口網：核准淨利率及境內利潤貢獻程度與營業利潤免稅名單查詢](./images/tax-consult-28-approve-net-interest-rate-list-inquiry.jpg)
 
 ## 四、信用卡已經全額付款，扣繳稅款怎麼算？
 
