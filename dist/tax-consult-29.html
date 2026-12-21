@@ -1,0 +1,1491 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="canonical" href="https://www.dajia01.com.tw/tax-consult-29.html">
+    <title>公司購買國外電子勞務，營業稅如何申報？401、403、408申報方式一次看懂 | 大佳稅務記帳士事務所</title>
+    <meta name="description" content="公司訂閱 ChatGPT、購買國外雲端軟體或支付境外電商服務費時，可能涉及購買國外勞務的營業稅申報義務。然而，不同類型營業人的處理方式並不相同，一般營業人、兼營免稅業務的營業人及小規模營業人，分別可能適用401、403申報書或408繳款書。本文整理三種申報方式、計算案例及常見錯誤，協助企業正確處理境外電子勞務的營業稅問題。">
+    
+    <style>
+        /* ---------- 全域重置與字型 ---------- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: "Segoe UI", "Microsoft JhengHei", "PingFang TC", sans-serif;
+            background-color: #f5f7fa;
+            color: #2d3748;
+            line-height: 1.6;
+        }
+
+        /* ---------- 容器（置中） ---------- */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* ---------- 1. HEAD (頁首 + 上方導覽) ---------- */
+        .header {
+            background-color: #1a365d;
+            color: white;
+            padding: 15px 0;
+            border-bottom: 4px solid #ecc94b;
+            position: relative;
+            z-index: 999;
+        }
+        .header-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .logo h1 {
+            font-size: 24px;
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+        .logo small {
+            font-size: 14px;
+            font-weight: 300;
+            opacity: 0.9;
+            display: block;
+        }
+
+        /* ===== 漢堡按鈕 (預設隱藏) ===== */
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+            padding: 5px;
+            margin-left: auto;
+        }
+        .hamburger span {
+            width: 28px;
+            height: 3px;
+            background: white;
+            margin: 4px 0;
+            border-radius: 2px;
+            transition: 0.3s;
+        }
+
+        /* ===== 頂部主選單 ===== */
+        .top-nav {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 8px 15px;
+        }
+        .top-nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 15px;
+            padding: 5px 0;
+            border-bottom: 2px solid transparent;
+            transition: 0.3s;
+            white-space: nowrap;
+        }
+        .top-nav a:hover {
+            border-bottom-color: #ecc94b;
+        }
+
+        /* ===== 下拉選單容器 (電腦版 hover 用) ===== */
+        .top-nav .dropdown {
+            position: relative;
+        }
+        .top-nav .dropdown-menu {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            background: white;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+            border-radius: 6px;
+            min-width: 200px;
+            padding: 8px 0;
+            z-index: 1000;
+            border: 1px solid #e2e8f0;
+        }
+        .top-nav .dropdown-menu a {
+            display: block;
+            padding: 8px 20px;
+            color: #2d3748;
+            border-bottom: none;
+            white-space: nowrap;
+            font-size: 14px;
+        }
+        .top-nav .dropdown-menu a:hover {
+            background-color: #f7fafc;
+            color: #1a365d;
+            border-left: 3px solid #ecc94b;
+        }
+        /* 電腦版 hover 觸發顯示 */
+        .top-nav .dropdown:hover .dropdown-menu {
+            display: block;
+        }
+
+        /* 下拉箭頭 (電腦版預設隱藏) */
+        .top-nav .arrow {
+            display: none;
+            font-size: 12px;
+            margin-left: 4px;
+            color: #a0aec0;
+            transition: 0.3s;
+        }
+
+        /* ---------- 2. BANNER (形象區) ---------- */
+        .banner {
+            background: linear-gradient(135deg, #2a4365 0%, #1a365d 100%);
+            color: white;
+            padding: 40px 0;
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        .banner h2 {
+            font-size: 28px;
+            font-weight: 300;
+            letter-spacing: 3px;
+        }
+        .banner p {
+            opacity: 0.8;
+            margin-top: 5px;
+        }
+
+        /* ---------- 3. MAIN (左側地圖 + 右側內容) ---------- */
+        .main-wrap {
+            display: flex;
+            gap: 30px;
+            align-items: flex-start;
+            padding-bottom: 40px;
+        }
+
+        /* 左側邊欄 (網站地圖) */
+        .sidebar {
+            width: 250px;
+            min-width: 200px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            padding: 20px 15px;
+            position: sticky;
+            top: 20px;
+            border: 1px solid #e2e8f0;
+        }
+        .sidebar h3 {
+            color: #1a365d;
+            font-size: 16px;
+            border-bottom: 2px solid #ecc94b;
+            padding-bottom: 10px;
+            margin-bottom: 15px;
+            letter-spacing: 1px;
+        }
+        .sidebar ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .sidebar ul li {
+            margin-bottom: 2px;
+        }
+        .sidebar ul li a {
+            display: block;
+            padding: 6px 12px;
+            border-radius: 6px;
+            color: #2d3748;
+            text-decoration: none;
+            font-size: 14px;
+            transition: 0.2s;
+            border-left: 3px solid transparent;
+        }
+        .sidebar ul li a:hover {
+            background-color: #edf2f7;
+            border-left-color: #ecc94b;
+        }
+        .sidebar ul ul {
+            padding-left: 20px;
+        }
+        .sidebar ul ul li a {
+            font-size: 13px;
+            padding: 4px 12px;
+            color: #4a5568;
+        }
+        .sidebar ul ul li a:hover {
+            background-color: #f7fafc;
+        }
+        .sidebar ul li a.active {
+            background-color: #ebf8ff;
+            border-left-color: #1a365d;
+            font-weight: 600;
+            color: #1a365d;
+        }
+        .sidebar .parent-item > a {
+            font-weight: 600;
+            color: #1a365d;
+        }
+
+        /* 右側內容區 */
+        .content-area {
+            flex: 1;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            padding: 30px 35px;
+            border: 1px solid #e2e8f0;
+            min-height: 400px;
+        }
+        .content-area h2 {
+            color: #1a365d;
+            border-bottom: 1px solid #e2e8f0;
+            padding-bottom: 10px;
+            margin-bottom: 15px;
+        }
+        .content-area .post-date {
+            color: #718096;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+        /* 僅適用於列表頁（不影響文章內文） */
+        .content-area > ul {
+            padding-left: 20px;
+        }
+        .content-area > ul > li {
+            margin-bottom: 10px;
+            list-style: none;
+            border-bottom: 1px dashed #edf2f7;
+            padding: 8px 0;
+        }
+        .content-area > ul > li > a {
+            color: #2b6cb0;
+            text-decoration: none;
+            font-size: 16px;
+        }
+        .content-area > ul > li > a:hover {
+            text-decoration: underline;
+        }
+        .content-area ul li a {
+            color: #2b6cb0;
+            text-decoration: none;
+            font-size: 16px;
+        }
+        .content-area ul li a:hover {
+            text-decoration: underline;
+        }
+
+
+        /* ---------- 文章頁樣式 ---------- */
+        .article-title {
+            color: #1a365d;
+            font-size: 28px;
+            line-height: 1.4;
+            margin-bottom: 16px;
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        .article-meta {
+            color: #718096;
+            font-size: 14px;
+            margin-bottom: 12px;
+        }
+
+        .article-meta .meta-item {
+            display: inline-block;
+        }
+
+        .article-meta .meta-divider {
+            margin: 0 8px;
+            color: #cbd5e0;
+        }
+
+        .article-taxonomy {
+            margin-bottom: 24px;
+            padding-bottom: 16px;
+            border-bottom: 1px solid #edf2f7;
+        }
+
+        .article-category {
+            display: inline-block;
+            padding: 4px 12px;
+            background: #ebf8ff;
+            color: #1a365d;
+            text-decoration: none;
+            border-radius: 4px;
+            font-size: 13px;
+            font-weight: 600;
+            margin-right: 8px;
+        }
+
+        .article-category:hover {
+            background: #bee3f8;
+        }
+
+        .article-tag {
+            display: inline-block;
+            padding: 4px 12px;
+            background: #f7fafc;
+            color: #4a5568;
+            border-radius: 4px;
+            font-size: 13px;
+            margin-right: 6px;
+            margin-bottom: 6px;
+            border:1px solid #e2e8f0;
+        }
+
+        /* 文章內文樣式 */
+        .post-content {
+            line-height: 1.9;
+            color: #2d3748;
+            font-size: 16px;
+        }
+
+        .post-content h2 {
+            color: #1a365d;
+            font-size: 22px;
+            margin-top: 36px;
+            margin-bottom: 16px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #ecc94b;
+            border-top: none;
+        }
+
+        .post-content h3 {
+            color: #2a4365;
+            font-size: 18px;
+            margin-top: 28px;
+            margin-bottom: 12px;
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        .post-content h4 {
+            color: #2a4365;
+            font-size: 16px;
+            margin-top: 20px;
+            margin-bottom: 10px;
+        }
+
+        .post-content p {
+            margin-bottom: 16px;
+        }
+
+        .post-content ul,
+        .post-content ol {
+            margin: 12px 0 16px 0;
+            padding-left: 28px;
+        }
+
+        .post-content li {
+            margin-bottom: 4px;
+            padding: 0;
+            border-bottom: none;
+            list-style: disc;
+            line-height: 1.8;
+        }
+
+        .post-content ol li {
+            list-style: decimal;
+        }
+
+        /* 子清單（無序清單的子清單） */
+        .post-content ul ul,
+        .post-content ol ul {
+            margin: 4px 0 4px 0;
+            padding-left: 24px;
+        }
+
+        /* 子清單的項目符號：空心圓 */
+        .post-content ul ul li,
+        .post-content ol ul li {
+            list-style: circle;
+        }
+
+        /* 第三層清單：實心方塊 */
+        .post-content ul ul ul li,
+        .post-content ol ul ul li {
+            list-style: square;
+        }
+
+        .post-content a {
+            color: #2b6cb0;
+            text-decoration: underline;
+        }
+
+        .post-content a:hover {
+            color: #1a365d;
+        }
+
+        .post-content strong {
+            color: #1a365d;
+            font-weight: 700;
+        }
+
+        /* 表格 */
+        .post-content table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-size: 15px;
+        }
+
+        .post-content th {
+            background: #edf2f7;
+            color: #1a365d;
+            padding: 10px 12px;
+            border: 1px solid #e2e8f0;
+            text-align: left;
+        }
+
+        .post-content td {
+            padding: 10px 12px;
+            border: 1px solid #e2e8f0;
+        }
+
+        .post-content tr:nth-child(even) td {
+            background: #f7fafc;
+        }
+
+        /* 引用區塊（法規引用、注意事項） */
+        .post-content blockquote {
+            margin: 20px 0;
+            padding: 16px 20px;
+            background: #fefcbf;
+            border-left: 4px solid #d69e2e;
+            border-radius: 0 6px 6px 0;
+            color: #744210;
+        }
+
+        .post-content blockquote p {
+            margin-bottom: 8px;
+        }
+
+        .post-content blockquote p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* ---------- 提示方塊（Notice Blocks） ---------- */
+        /* ---------- 使用範例 ----------
+        由於 Markdown 不支援自訂的 ::: warning 之類的語法，你需要直接在 .md 檔案中寫 HTML。以下是四種提示方塊的範例：
+        <div class="notice notice-quote">
+            💬「專業不是靠頭銜，而是靠每一次為客戶解決問題所累積的信任。」—— 本所主持記帳士
+        </div>
+        <div class="notice notice-warning">
+            <strong>⚠️ 注意：</strong> 請於次月 10 日前完成繳款作業，以免產生滯納金。
+        </div>
+        <div class="notice notice-info">
+            <strong>📌 說明：</strong> 本篇文章適用於 113 年度的營所稅申報。
+        </div>
+        <div class="notice notice-success">
+            <strong>✅ 提示：</strong> 若您不確定是否適用，歡迎來電洽詢本所。
+        </div>
+        <div class="notice notice-danger">
+            <strong>🚫 警告：</strong> 逾期申報將加徵滯納金及滯納利息，請務必留意期限。
+        </div>
+        */
+        .notice {
+            padding: 16px 20px;
+            border-radius: 0 6px 6px 0;
+            margin: 20px 0;
+            line-height: 1.8;
+            font-size: 15px;
+        }
+        .notice p {
+            margin-bottom: 8px;
+        }
+        .notice p:last-child {
+            margin-bottom: 0;
+        }
+        .notice strong {
+            font-weight: 700;
+        }
+        /* 💬 一般引用（灰色 + 白底） */
+        .notice-quote {
+            background: #ffffff;
+            border-left: 4px solid #a0aec0;
+            color: #4a5568;
+            font-style: italic;
+        }
+        .notice-quote strong {
+            color: #2d3748;
+        }
+        /* ⚠️ 注意（黃色） */
+        .notice-warning {
+            background: #fefcbf;
+            border-left: 4px solid #d69e2e;
+            color: #744210;
+        }
+        .notice-warning strong {
+            color: #744210;
+        }
+        /* 📌 說明（藍色） */
+        .notice-info {
+            background: #ebf8ff;
+            border-left: 4px solid #2b6cb0;
+            color: #2a4365;
+        }
+        .notice-info strong {
+            color: #2a4365;
+        }
+        /* ✅ 提示（綠色） */
+        .notice-success {
+            background: #f0fff4;
+            border-left: 4px solid #38a169;
+            color: #22543d;
+        }
+        .notice-success strong {
+            color: #22543d;
+        }
+        /* 🚫 警告（紅色） */
+        .notice-danger {
+            background: #fff5f5;
+            border-left: 4px solid #e53e3e;
+            color: #742a2a;
+        }
+        .notice-danger strong {
+            color: #742a2a;
+        }
+
+        /* 圖片 */
+        .post-content img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            margin: 20px 0;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        }
+
+        /* 相關文章 */
+        .related-articles {
+            margin-top: 40px;
+            padding: 20px 24px;
+            background: #f7fafc;
+            border-radius: 8px;
+            border-left: 4px solid #1a365d;
+        }
+
+        .related-articles h3 {
+            color: #1a365d;
+            font-size: 18px;
+            margin-bottom: 12px;
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        .related-articles ul {
+            padding-left: 0;
+            margin: 0;
+        }
+
+        .related-articles li {
+            list-style: none;
+            padding: 8px 0;
+            border-bottom: 1px dashed #e2e8f0;
+        }
+
+        .related-articles li:last-child {
+            border-bottom: none;
+        }
+
+        .related-articles a {
+            color: #2b6cb0;
+            text-decoration: none;
+            font-size: 15px;
+        }
+
+        .related-articles a:hover {
+            text-decoration: underline;
+        }
+
+        .related-articles .related-date {
+            color: #718096;
+            font-size: 13px;
+        }
+
+        /* CTA 區塊 */
+        .article-cta {
+            margin-top: 30px;
+            padding: 24px;
+            background: #ebf8ff;
+            border-radius: 8px;
+            border-left: 4px solid #2b6cb0;
+            text-align: center;
+        }
+
+        .article-cta h3 {
+            color: #1a365d;
+            font-size: 20px;
+            margin-bottom: 10px;
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        .article-cta p {
+            color: #4a5568;
+            margin-bottom: 16px;
+        }
+
+        .cta-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .cta-btn {
+            display: inline-block;
+            padding: 10px 24px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 15px;
+            transition: 0.2s;
+        }
+
+        .cta-btn-primary {
+            background: #1a365d;
+            color: white;
+        }
+
+        .cta-btn-primary:hover {
+            background: #2a4365;
+        }
+
+        .cta-btn-secondary {
+            background: white;
+            color: #1a365d;
+            border: 2px solid #1a365d;
+        }
+
+        .cta-btn-secondary:hover {
+            background: #f7fafc;
+        }
+
+        /* LINE 按鈕（綠色） */
+        .cta-btn-line {
+            background: #06C755;
+            color: white;
+        }
+        .cta-btn-line:hover {
+            background: #05a847;
+        }
+
+        /* 回列表 + 看更多 */
+        .article-nav {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #e2e8f0;
+            flex-wrap: wrap;
+        }
+
+        .article-nav-btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background: #f7fafc;
+            color: #2b6cb0;
+            text-decoration: none;
+            border-radius: 6px;
+            font-size: 14px;
+            border: 1px solid #e2e8f0;
+            transition: 0.2s;
+        }
+
+        .article-nav-btn:hover {
+            background: #1a365d;
+            color: white;
+            border-color: #1a365d;
+        }
+
+
+        /* ---------- 麵包屑導航 ---------- */
+        .breadcrumb {
+            font-size: 14px;
+            color: #718096;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #edf2f7;
+        }
+        .breadcrumb a {
+            color: #2b6cb0;
+            text-decoration: none;
+        }
+        .breadcrumb a:hover {
+            text-decoration: underline;
+        }
+        .breadcrumb .current {
+            color: #2d3748;
+            font-weight: 600;
+        }
+
+        /* ---------- 分頁導航樣式 ---------- */
+        .pagination {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 8px;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #e2e8f0;
+            flex-wrap: wrap;
+        }
+        .pagination a,
+        .pagination span {
+            display: inline-block;
+            padding: 6px 14px;
+            border-radius: 6px;
+            font-size: 14px;
+            text-decoration: none;
+            transition: 0.2s;
+        }
+        .pagination a {
+            color: #2b6cb0;
+            background: #edf2f7;
+            border: 1px solid #e2e8f0;
+        }
+        .pagination a:hover {
+            background: #2b6cb0;
+            color: white;
+            border-color: #2b6cb0;
+        }
+        .pagination .current {
+            background: #1a365d;
+            color: white;
+            border: 1px solid #1a365d;
+        }
+        .pagination .disabled {
+            color: #a0aec0;
+            background: #f7fafc;
+            border: 1px solid #e2e8f0;
+            cursor: not-allowed;
+        }
+        .pagination .prev,
+        .pagination .next {
+            font-weight: 500;
+        }
+
+        /* ---------- 4. FOOT (頁尾) ---------- */
+        .footer {
+            background-color: #1a365d;
+            color: #cbd5e0;
+            text-align: center;
+            padding: 25px 0;
+            border-top: 4px solid #ecc94b;
+            margin-top: 20px;
+            font-size: 14px;
+        }
+        .footer a {
+            color: #ecc94b;
+            text-decoration: none;
+        }
+
+        /* ======================================================
+                   📱 手機版 RWD (響應式)
+                   ====================================================== */
+        @media (max-width: 768px) {
+            /* 漢堡按鈕顯示 */
+            .hamburger {
+                display: flex;
+            }
+            /* 手機版：首頁的兩欄/三欄布局改為一欄 */
+            .content-area div[style*="grid"] {
+                grid-template-columns: 1fr !important;
+            }
+
+            /* 頂部選單調整 */
+            .header-inner {
+                flex-direction: row;
+                flex-wrap: wrap;
+            }
+            .top-nav {
+                display: none;          /* 預設隱藏 */
+                flex-direction: column;
+                width: 100%;
+                padding: 15px 0 5px 0;
+                gap: 5px;
+                border-top: 1px solid rgba(255,255,255,0.1);
+                margin-top: 10px;
+            }
+            .top-nav.active {
+                display: flex;          /* 點擊漢堡後顯示 */
+            }
+            .top-nav a {
+                width: 100%;
+                padding: 10px 12px;
+                border-bottom: none;
+                border-radius: 4px;
+                font-size: 16px;
+            }
+            .top-nav a:hover {
+                background-color: rgba(255,255,255,0.05);
+                border-bottom: none;
+            }
+
+            /* 手機版下拉選單處理 */
+            .top-nav .dropdown {
+                width: 100%;
+            }
+            .top-nav .dropdown > a {
+                display: inline-block;
+                width: auto;
+                padding-right: 5px;
+            }
+            /* 手機版箭頭顯示 */
+            .top-nav .arrow {
+                display: inline-block;
+                font-size: 14px;
+                margin-left: 8px;
+                cursor: pointer;
+                padding: 10px 10px 10px 5px;
+                transition: 0.3s;
+                color: #a0aec0;
+            }
+            .top-nav .dropdown.open .arrow {
+                transform: rotate(180deg);
+                color: #ecc94b;
+            }
+
+            /* 手機版子選單 */
+            .top-nav .dropdown-menu {
+                display: none;          /* 預設隱藏 */
+                position: static;
+                box-shadow: none;
+                background: rgba(255,255,255,0.05);
+                border-radius: 0;
+                padding: 0 0 0 20px;
+                margin-top: 2px;
+                border: none;
+                width: 100%;
+            }
+            .top-nav .dropdown-menu a {
+                color: #cbd5e0;
+                padding: 8px 12px;
+                font-size: 15px;
+                border-left: 2px solid transparent;
+            }
+            .top-nav .dropdown-menu a:hover {
+                background: rgba(255,255,255,0.05);
+                border-left-color: #ecc94b;
+                color: white;
+            }
+            /* 當父層 .dropdown 加上 .open 時，顯示子選單 */
+            .top-nav .dropdown.open .dropdown-menu {
+                display: block;
+            }
+
+            /* ★★★ 手機版：隱藏左側「網站導覽」★★★ */
+            .sidebar {
+                display: none;
+            }
+
+            /* 內容區滿版 */
+            .content-area {
+                padding: 20px;
+                min-height: 300px;
+            }
+
+            .banner h2 {
+                font-size: 22px;
+            }
+        }
+
+        /* 小手機 (小於 480px) */
+        @media (max-width: 480px) {
+            .container {
+                padding: 0 10px;
+            }
+            .logo h1 {
+                font-size: 18px;
+            }
+            .top-nav a {
+                font-size: 15px;
+                padding: 8px 10px;
+            }
+            .content-area {
+                padding: 15px;
+            }
+        }
+    </style>
+
+        <script type="application/ld+json">
+        {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "公司購買國外電子勞務，營業稅如何申報？401、403、408申報方式一次看懂",
+        "description": "公司訂閱 ChatGPT、購買國外雲端軟體或支付境外電商服務費時，可能涉及購買國外勞務的營業稅申報義務。然而，不同類型營業人的處理方式並不相同，一般營業人、兼營免稅業務的營業人及小規模營業人，分別可能適用401、403申報書或408繳款書。本文整理三種申報方式、計算案例及常見錯誤，協助企業正確處理境外電子勞務的營業稅問題。",
+        "datePublished": "2026-12-01",
+        "dateModified": "2026-12-01",
+        "author": {
+            "@type": "Organization",
+            "name": "大佳稅務記帳士事務所"
+        },
+        "publisher": {
+            "@type": "Organization",
+            "name": "大佳稅務記帳士事務所"
+        },
+        "articleSection": "稅務申報與諮詢",
+        "keywords": ["購買國外勞務營業稅","境外電子勞務申報","401申報書第74欄","ChatGPT營業稅申報","國外軟體訂閱營業稅","境外電商5%營業稅"]
+        }
+        </script>
+
+        <script type="application/ld+json">
+        {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "首頁",
+              "item": "https://www.dajia01.com.tw/index.html"
+            },
+    {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "服務內容總覽",
+              "item": "https://www.dajia01.com.tw/services.html"
+            },
+    {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "稅務申報與諮詢",
+              "item": "https://www.dajia01.com.tw/tax-consult.html"
+            },
+    {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "公司購買國外電子勞務，營業稅如何申報？401、403、408申報方式一次看懂",
+              "item": "https://www.dajia01.com.tw/tax-consult-29.html"
+            }
+        ]
+        }
+        </script>
+</head>
+<body>
+
+    <!-- ====== 1. HEAD (頁首 + 漢堡 + 頂部選單) ====== -->
+    <header class="header">
+        <div class="container header-inner">
+            <!-- Logo -->
+            <div class="logo">
+                <a href="index.html" style="text-decoration: none; color: inherit;">
+                    <h1>大佳稅務記帳士事務所</h1>
+                    <small>專業 · 誠信 · 永續經營</small>
+                </a>
+            </div>
+
+            <!-- 漢堡按鈕 (三條線) -->
+            <div class="hamburger" id="hamburgerBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <!-- 頂部主選單 -->
+            <!--
+                ⚠️ 注意：若在 build.js 中新增分類，請同時更新此導航列。
+                目前結構：最新消息 (下有稅務新聞、本所公告)，
+                服務內容總覽 (下有 7 項服務)。
+            -->
+            <nav class="top-nav" id="topNav">
+                <!-- 首頁 -->
+                <a href="index.html">🏠 首頁</a>
+
+                <!-- 最新消息 (下拉選單) -->
+                <div class="dropdown">
+                    <a href="news.html">📰 最新消息</a>
+                    <span class="arrow">▼</span>
+                    <div class="dropdown-menu">
+                        <a href="tax-news.html">稅務新聞</a>
+                        <a href="firm-news.html">本所公告</a>
+                    </div>
+                </div>
+
+                <!-- 事務所簡介 -->
+                <a href="about.html">📄 事務所簡介</a>
+
+                <!-- 服務內容總覽 (下拉選單) -->
+                <div class="dropdown">
+                    <a href="services.html">📋 服務內容總覽</a>
+                    <span class="arrow">▼</span>
+                    <div class="dropdown-menu">
+                        <a href="company-reg.html">公司設立/變更登記</a>
+                        <a href="accounting.html">帳務處理</a>
+                        <a href="tax-consult.html">稅務申報與諮詢</a>
+                        <a href="labor-ins.html">勞健保專區</a>
+                        <a href="licensed-business.html">特許行業登記</a>
+                        <a href="foreign-invest.html">外國人投資</a>
+                        <a href="addr-rental.html">登記地址租借/虛擬辦公室</a>
+                    </div>
+                </div>
+
+                <!-- 小工具 (下拉選單) -->
+                <div class="dropdown">
+                    <a href="#">🛠️ 小工具</a>
+                    <span class="arrow">▼</span>
+                    <div class="dropdown-menu">
+                        <a href="tool_invoice.html">手開發票小幫手</a>
+                        <a href="tool_rent.html">租金扣繳計算機</a>
+                        <a href="tool_withholding.html">所得扣繳計算機</a>
+                    </div>
+                </div>
+
+                <!-- 常用連結 -->
+                <a href="links.html">🔗 常用連結</a>
+
+                <!-- 聯絡我們 -->
+                <a href="contact.html">📞 聯絡我們</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ====== 2. BANNER (形象標語) ====== -->
+    <section class="banner">
+        <div class="container">
+            <h2>您事業最值得信賴的夥伴</h2>
+            <p>專精於公司登記、稅務申報、帳務處理與諮詢服務</p>
+        </div>
+    </section>
+
+    <!-- ====== 3. MAIN (左側地圖 + 右側內容) ====== -->
+    <main class="container main-wrap">
+        <!-- 左側邊欄 (網站導覽) -->
+        <aside class="sidebar">
+            <h3>📌 網站導覽</h3>
+            <ul>
+                <li><a href="index.html">🏠 首頁</a></li>
+                <li class="parent-item">
+                    <a href="news.html">📰 最新消息</a>
+                    <ul>
+                        <li><a href="tax-news.html">稅務新聞</a></li>
+                        <li><a href="firm-news.html">本所公告</a></li>
+                    </ul>
+                </li>
+                <li><a href="about.html">📄 事務所簡介</a></li>
+                <li class="parent-item">
+                    <a href="services.html">📋 服務內容總覽</a>
+                    <ul>
+                        <li><a href="company-reg.html">公司設立/變更登記</a></li>
+                        <li><a href="accounting.html">帳務處理</a></li>
+                        <li><a href="tax-consult.html">稅務申報與諮詢</a></li>
+                        <li><a href="labor-ins.html">勞健保專區</a></li>
+                        <li><a href="licensed-business.html">特許行業登記</a></li>
+                        <li><a href="foreign-invest.html">外國人投資</a></li>
+                        <li><a href="addr-rental.html">登記地址租借/虛擬辦公室</a></li>
+                    </ul>
+                </li>
+                <!-- 小工具 -->
+                <li class="parent-item">
+                    <a href="#">🛠️ 小工具</a>
+                    <ul>
+                        <li><a href="tool_invoice.html">手開發票小幫手</a></li>
+                        <li><a href="tool_rent.html">租金扣繳計算機</a></li>
+                        <li><a href="tool_withholding.html">所得扣繳計算機</a></li>
+                    </ul>
+                </li>
+                <li><a href="links.html">🔗 常用連結</a></li>
+                <li><a href="contact.html">📞 聯絡我們</a></li>
+            </ul>
+        </aside>
+
+        <!-- 右側內容區 -->
+        <section class="content-area">
+            <!-- 麵包屑 -->
+<div class="breadcrumb">
+    <a href="index.html">首頁</a> › <a href="services.html">服務內容總覽</a> › <a href="tax-consult.html">稅務申報與諮詢</a> › <span class="current">公司購買國外電子勞務，營業稅如何申報？401、403、408申報方式一次看懂</span>
+</div>
+
+<!-- 文章標題 -->
+<h1 class="article-title">公司購買國外電子勞務，營業稅如何申報？401、403、408申報方式一次看懂</h1>
+
+<!-- 文章資訊列 -->
+<div class="article-meta">
+    <span class="meta-item">📅 2026-12-01</span>
+    <span class="meta-divider">｜</span>
+    <span class="meta-item">✍️ 大佳稅務記帳士事務所</span>
+    <span class="meta-divider">｜</span>
+    <span class="meta-item">⏱️ 約 17 分鐘</span>
+</div>
+
+<!-- 分類與標籤 -->
+<div class="article-taxonomy">
+    <a href="tax-consult.html" class="article-category">🏷️ 稅務申報與諮詢</a>
+    <span class="article-tag">購買國外勞務營業稅</span><span class="article-tag">境外電子勞務申報</span><span class="article-tag">401申報書第74欄</span><span class="article-tag">ChatGPT營業稅申報</span><span class="article-tag">國外軟體訂閱營業稅</span><span class="article-tag">境外電商5%營業稅</span>
+</div>
+
+<!-- 文章內文 -->
+<div class="post-content">
+    <p>公司訂閱 ChatGPT、購買國外雲端軟體或支付境外電商服務費時，可能涉及購買國外勞務的營業稅申報義務。然而，不同類型營業人的處理方式並不相同，一般營業人、兼營免稅業務的營業人及小規模營業人，分別可能適用401、403申報書或408繳款書。本文整理三種申報方式、計算案例及常見錯誤，協助企業正確處理境外電子勞務的營業稅問題。</p>
+<p><img loading="lazy" src="./images/tax-consult-29-tax-issues-regarding-buy-electronic-services.jpg" alt="公司購買國外電子勞務，營業稅如何申報？401、403、408申報方式一次看懂"></p>
+<h2>公司訂閱國外軟體，為什麼還要注意營業稅？</h2>
+<p>現在許多企業會使用國外提供的線上服務，例如：</p>
+<ul>
+<li>ChatGPT、OpenAI API 等 AI 工具</li>
+<li>國外雲端軟體及訂閱服務</li>
+<li>Google、Facebook 等境外網路廣告服務</li>
+<li>國外線上資料庫</li>
+<li>其他境外電子勞務</li>
+</ul>
+<p>這些服務通常透過網路訂閱，並使用信用卡或其他電子支付方式付款。</p>
+<div class="notice notice-quote">
+許多老闆會認為：
+<br>
+「國外公司已經收到款項，我們只是購買服務，為什麼還需要申報營業稅？」
+</div><p>其實，依營業稅法規定，<strong>向在台灣沒有固定營業場所的境外業者購買電子勞務，可能需要由國內買受人自行申報或繳納營業稅</strong>。</p>
+<p>不過，是否需要實際繳納5%營業稅，還要看公司的營業人身分及購買用途。</p>
+<h2>一、什麼是購買國外電子勞務？</h2>
+<p>簡單來說，企業透過網路向境外業者購買線上提供的服務，就可能涉及購買國外電子勞務的營業稅規定。</p>
+<p>例如：</p>
+<ul>
+<li>訂閱國外 AI 服務。</li>
+<li>使用國外雲端管理系統。</li>
+<li>向境外平台購買網路廣告。</li>
+<li>使用境外線上資料庫。</li>
+</ul>
+<p>依《加值型及非加值型營業稅法》第36條規定，<strong>國內買受人向在我國沒有固定營業場所的外國業者購買勞務，應依相關規定辦理營業稅申報或繳納</strong>。</p>
+<p>這種由買受人負責處理營業稅的制度，實務上常稱為逆向課稅。</p>
+<h3>特別注意</h3>
+<p>境外電商是否已在台灣辦理稅籍登記，與國內企業購買電子勞務的申報義務，不能直接混為一談。</p>
+<p>財政部指出，境外電商銷售電子勞務給境內自然人，與銷售給國內營業人或機關團體，適用不同的營業稅處理方式。</p>
+<h2>二、401、403、408有什麼不同？</h2>
+<p>這是本文最重要的比較。</p>
+<p>購買國外電子勞務，應先確認買受人身分，再決定申報方式。</p>
+<p>401、403、408比較表</p>
+<table>
+<thead>
+<tr>
+<th>比較項目</th>
+<th>401申報書</th>
+<th>403申報書</th>
+<th>408繳款書</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>主要適用對象</td>
+<td>一般加值型營業人</td>
+<td>兼營應稅與免稅業務的加值型營業人</td>
+<td>小規模營業人、機關團體及其他適用者</td>
+</tr>
+<tr>
+<td>常見情況</td>
+<td>一般公司購買國外軟體供應稅業務使用</td>
+<td>公司同時經營應稅及免稅業務</td>
+<td>免用統一發票商號、非營利機關團體</td>
+</tr>
+<tr>
+<td>是否須申報</td>
+<td>是</td>
+<td>是</td>
+<td>依規定自行報繳</td>
+</tr>
+<tr>
+<td>是否繳納5%營業稅</td>
+<td>符合專供應稅業務使用條件者免繳</td>
+<td>依兼營營業人規定計算</td>
+<td>一般電子勞務原則按5%計算</td>
+</tr>
+<tr>
+<td>申報方式</td>
+<td>401申報書第74欄</td>
+<td>403申報書相關欄位及稅額計算</td>
+<td>購買國外勞務營業稅繳款書</td>
+</tr>
+<tr>
+<td>申報期限</td>
+<td>給付報酬之次期開始15日內</td>
+<td>給付報酬之次期開始15日內</td>
+<td>給付報酬之次期15日以前</td>
+</tr>
+</tbody></table>
+<p>資料依據：財政部購買境外電子勞務營業稅相關說明。</p>
+<p>提醒： 401、403、408是申報書或繳款書類型，不是單純依公司規模大小自行選擇。實際應依營業人的課稅方式及購買用途判斷。</p>
+<p>延伸閱讀：</p>
+<p>什麼是兼營應稅與免稅業務？免稅免的是什麼稅？可以參考這一篇：<a href="./accounting-33.html">營業稅「免稅」比較划算？一次搞懂 403 申報書、適用行業與放棄免稅攻略</a></p>
+<h2>三、401申報書：一般公司購買國外電子勞務</h2>
+<p>這是許多一般公司最常遇到的情況。</p>
+<h3>適用情境</h3>
+<p>例如：</p>
+<p>甲公司是一家提供應稅服務的顧問公司，使用統一發票，並以401申報書辦理營業稅申報。</p>
+<p>公司每月支付國外 AI 訂閱費，供員工處理：</p>
+<ul>
+<li>客戶企劃</li>
+<li>商業文件</li>
+<li>業務資料</li>
+<li>公司行政工作</li>
+</ul>
+<p>若<strong>購買的服務專供經營應稅貨物或勞務使用</strong>，符合營業稅法第36條規定者，可<strong>以免予繳納購買國外勞務的營業稅</strong>。</p>
+<h3>但仍須申報</h3>
+<p>財政部提醒：</p>
+<p>即使免予繳納營業稅，仍應將購買國外勞務的給付金額，<strong>填列於401申報書第74欄。</strong></p>
+<h3>實際案例</h3>
+<p>假設甲公司於某一期支付國外 AI 訂閱費：</p>
+<ul>
+<li>給付金額：10,000元</li>
+<li>專供應稅業務使用</li>
+<li>符合免繳購買國外勞務營業稅規定</li>
+</ul>
+<p>處理方式：</p>
+<ul>
+<li>確認服務供應稅業務使用。</li>
+<li>整理國外帳單及付款紀錄。</li>
+<li>於401申報書第74欄申報給付額10,000元。</li>
+<li>符合免繳規定者，無須另外繳納該筆5%營業稅。</li>
+</ul>
+<p>重要觀念：<strong>免繳不代表免申報</strong>。</p>
+<p>您會看401表嗎？您知道74欄在哪裡嗎？想更深入了解的老闆可以參考這一篇：<a href="./accounting-15.html">營業稅申報完成後該如何看401表？成立公司後老闆的第一課。</a></p>
+<h2>四、403申報書：兼營應稅及免稅業務的企業</h2>
+<p>如果公司同時經營應稅及免稅業務，購買國外電子勞務時，就需要更加注意。</p>
+<h3>什麼是兼營營業人？</h3>
+<p>例如：</p>
+<ul>
+<li>同時銷售應稅與免稅商品的企業。</li>
+<li>同時提供應稅與免稅服務的營業人。</li>
+</ul>
+<p>這類營業人購買國外勞務時，應依《兼營營業人營業稅額計算辦法》計算相關營業稅。</p>
+<h3>403營業稅如何計算？</h3>
+<p>以採用比例扣抵法的兼營營業人為例，計算概念為：</p>
+<p>應納營業稅＝購買國外勞務給付額 × 5% × 不得扣抵比例</p>
+<p>實際仍須依適用的計算方法及相關規定辦理。</p>
+<h3>實際案例</h3>
+<p>假設乙公司：</p>
+<ul>
+<li>購買國外電子勞務：10,000元</li>
+<li>適用營業稅率：5%</li>
+<li>當期不得扣抵比例：20%</li>
+</ul>
+<p>計算：</p>
+<p>10,000元 × 5% × 20% ＝ 100元</p>
+<p>因此，在上述假設條件下：</p>
+<ul>
+<li>購買國外勞務給付額：10,000元</li>
+<li>應納營業稅：100元</li>
+</ul>
+<p>這與一般專營應稅業務公司的處理方式不同。</p>
+<p>財政部亦曾以兼營營業人購買國外電子勞務為例，說明依不得扣抵比例計算應納營業稅的方式。</p>
+<h3>兼營營業人還要注意年度調整</h3>
+<p>兼營營業人除當期申報外，年度最後一期可能還需要依當年度不得扣抵比例調整購買國外勞務的營業稅額。</p>
+<p>採比例扣抵法及直接扣抵法者，調整公式不同。</p>
+<p><strong>事務所提醒：兼營營業人不能只在付款當期計算一次，就忽略年度調整問題</strong>。</p>
+<h2>五、408繳款書：小規模營業人及機關團體</h2>
+<p>許多小型商號沒有使用統一發票，平時由國稅局查定課徵營業稅。</p>
+<p>因此容易產生疑問：</p>
+<div class="notice notice-quote">
+「我們平常不用申報401，也沒有開統一發票，購買國外軟體還需要繳營業稅嗎？」
+</div><p>答案是：仍應依購買國外勞務的相關規定處理。</p>
+<h3>常見適用對象</h3>
+<p>例如：</p>
+<ul>
+<li>查定課徵的小規模營業人。</li>
+<li>非營利機關團體。</li>
+<li>其他不使用401、403等申報書報繳的適用對象。</li>
+</ul>
+<p>這些買受人向境外電商購買電子勞務，應依規定填具「購買國外勞務營業稅繳款書（408）」繳納營業稅。</p>
+<h3>實際案例</h3>
+<p>假設丙商號：</p>
+<ul>
+<li>屬於免用統一發票的小規模營業人。</li>
+<li>購買國外雲端軟體。</li>
+<li>給付金額：10,000元。</li>
+<li>該筆交易適用5%營業稅。</li>
+</ul>
+<p>計算：</p>
+<p>10,000元 × 5% ＝ 500元</p>
+<p>在上述假設下，丙商號應依規定使用408繳款書繳納500元營業稅。</p>
+<h3>408繳款書在哪裡取得？</h3>
+<p>可至財政部稅務入口網使用：購買國外勞務營業稅繳款書（408）</p>
+<p><strong>提醒</strong>： 408是購買國外勞務的繳款書，不代表所有小規模營業人都要改用一般營業稅申報制度。</p>
+<h2>六、購買國外電子勞務，申報期限怎麼算？</h2>
+<p>依財政部說明，<strong>購買國外勞務應於給付報酬之次期開始15日內</strong>依規定申報或繳納營業稅。</p>
+<h3>舉例</h3>
+<p>假設公司於5月支付國外電子勞務費用，屬5至6月營業稅期別。</p>
+<p>一般應於下一期開始的7月15日前，依規定完成相關申報或繳納。</p>
+<p>實際仍應注意適用期別及法定期限是否有調整。</p>
+<h3>特別提醒</h3>
+<p><strong>營業稅申報期限與境外所得稅扣繳期限不同</strong>。</p>
+<p>不能因為已經完成營業稅申報，就認為相關所得稅扣繳義務也已完成。</p>
+<h2>七、常見問題 FAQ</h2>
+<h3>Q1：公司訂閱ChatGPT，一定要另外繳5%營業稅嗎？</h3>
+<p>不一定。</p>
+<p>若為一般加值型營業人，且購買服務專供應稅營業使用，符合規定者免予繳納購買國外勞務營業稅，但仍須申報給付額。</p>
+<h3>Q2：401申報書第74欄是什麼？</h3>
+<p>是用於申報購買國外勞務給付額的欄位。</p>
+<p>符合免繳營業稅條件的一般營業人，仍應依規定填報。</p>
+<h3>Q3：兼營營業人購買國外電子勞務，一定要繳完整5%嗎？</h3>
+<p>不一定。</p>
+<p>應依兼營營業人營業稅額計算辦法及適用的計算方式，計算實際應納稅額。</p>
+<h3>Q4：小規模營業人購買國外軟體，需要使用408嗎？</h3>
+<p>屬適用408繳款書的買受人，應依規定填具408並繳納購買國外勞務營業稅。</p>
+<h3>Q5：國外電商已經開立電子發票，公司還需要申報嗎？</h3>
+<p>應先確認交易對象及買受人身分。</p>
+<p>境外電商銷售電子勞務給境內自然人，與銷售給境內營業人或機關團體，適用的營業稅規定不同。</p>
+<h3>Q6：忘記申報購買國外勞務營業稅怎麼辦？</h3>
+<p>應儘速確認是否有漏報或漏繳情形。</p>
+<p>符合《稅捐稽徵法》第48條之1規定的案件，在未經檢舉或調查前主動補報、補繳稅款並加計利息，可能適用免罰規定。</p>
+<h2>五、事務所觀點</h2>
+<h3>一、購買國外電子勞務，先確認營業人身分</h3>
+<p>許多企業在申報時只注意付款金額，卻忽略不同營業人適用的申報方式不同。</p>
+<p>因此，建議先確認：</p>
+<ul>
+<li>是否使用401申報書。</li>
+<li>是否兼營免稅業務而適用403。</li>
+<li>是否屬於使用408繳款書的買受人。</li>
+<li>購買服務是否專供應稅營業使用。</li>
+</ul>
+<p><strong>先確認身分與用途，再決定申報方式，比直接套用5%稅率更重要</strong>。</p>
+<h3>二、401免繳營業稅，不代表沒有申報義務</h3>
+<p>這是一般公司容易忽略的問題。</p>
+<p>企業若購買國外電子勞務專供應稅業務使用，符合規定者可以免予繳納營業稅。</p>
+<p>但仍須申報購買國外勞務的給付額。</p>
+<p>因此，事務所建議企業不要只將國外信用卡費用入帳，也應將相關付款資料提供記帳人員。</p>
+<h3>三、兼營營業人應注意不得扣抵比例</h3>
+<p>兼營應稅與免稅業務的企業，營業稅計算相對複雜。</p>
+<p>尤其涉及：</p>
+<ul>
+<li>不得扣抵比例。</li>
+<li>比例扣抵法。</li>
+<li>直接扣抵法。</li>
+<li>年度最後一期調整。</li>
+</ul>
+<p>建議由熟悉兼營營業稅規定的財會人員協助確認，以降低計算錯誤風險。</p>
+<h3>四、建議建立國外電子勞務付款清單</h3>
+<p>企業可將下列資訊集中管理：</p>
+<ul>
+<li>境外服務名稱。</li>
+<li>實際收款業者。</li>
+<li>付款日期。</li>
+<li>給付金額及幣別。</li>
+<li>訂閱或服務期間。</li>
+<li>業務使用用途。</li>
+<li>適用申報方式。</li>
+<li>營業稅申報或繳款紀錄。</li>
+</ul>
+<p>這樣不僅方便記帳，也有助於後續稅務申報及查核。</p>
+<h2>事務所提醒</h2>
+<p>公司購買 ChatGPT、國外雲端軟體及其他境外電子勞務，是否需要繳納5%營業稅，不能一概而論。</p>
+<p>一般營業人、兼營營業人及小規模營業人，可能分別適用401、403申報書或408繳款書。</p>
+<p>建議企業在購買國外服務時，先確認營業人身分、服務用途及適用申報規定，並保留完整帳單及付款紀錄，避免因漏報或申報方式錯誤而產生稅務風險。</p>
+
+</div>
+
+<!-- 相關文章 -->
+<div class="related-articles"><h3>📚 相關文章</h3><ul><li>📌 <a href="tax-consult-26.html">115年度綜合所得稅免稅額、標準扣除額、薪資特別扣除額、身心障礙特別扣除額、課稅級距、退職所得及最低稅負制</a> <span class="related-date">（2026-12-07）</span></li><li>📌 <a href="tax-consult-16.html">透過臉書或LINE銷售產品逃不過國稅局「法眼」了</a> <span class="related-date">（2022-09-10）</span></li><li>📌 <a href="tax-consult-15.html">網紅課稅怎麼看？114年最新規範重點一次搞懂</a> <span class="related-date">（2022-09-10）</span></li></ul></div>
+
+<!-- CTA 區塊 -->
+
+        <div class="article-cta">
+            <h3>需要專人協助嗎？</h3>
+            <p>我們提供免費初步諮詢，歡迎與我們聯繫。</p>
+            <div class="cta-buttons">
+                <a href="tel:0938365926" class="cta-btn cta-btn-primary">📞 電話諮詢</a>
+                <a href="https://lin.ee/rYNOjLg" target="_blank" rel="noopener" class="cta-btn cta-btn-line">💬 加入 LINE</a>
+                <a href="contact.html" class="cta-btn cta-btn-secondary">✉️ 聯絡我們</a>
+            </div>
+        </div>
+
+<!-- 回列表 + 看更多 -->
+
+        <div class="article-nav">
+            <a href="tax-consult.html" class="article-nav-btn">← 回稅務申報與諮詢列表</a>
+            <a href="tax-consult.html" class="article-nav-btn">看更多稅務申報與諮詢 →</a>
+        </div>
+        </section>
+        
+    </main>
+
+    <!-- ====== 4. FOOT (頁尾) ====== -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 大佳稅務記帳士事務所</p>
+            <p>地址：台北市松山區復興北路15號5樓之9</p>
+            <p>電話：0938-365-926　(02)8771-8346</p>
+            <p style="margin-top: 8px;">
+                <a href="https://lin.ee/rYNOjLg" target="_blank" rel="noopener" style="color: #ecc94b; text-decoration: none; font-weight: 600;">💬 加入 LINE 好友</a>
+            </p>
+        </div>
+    </footer>
+
+    <!-- ====== JavaScript (控制漢堡與手機版下拉) ====== -->
+<script>
+    (function() {
+        // 1. 漢堡按鈕：切換選單顯示
+        const hamburger = document.getElementById('hamburgerBtn');
+        const topNav = document.getElementById('topNav');
+
+        if (hamburger && topNav) {
+            hamburger.addEventListener('click', function() {
+                topNav.classList.toggle('active');
+            });
+        }
+
+        // 2. 手機版：點擊箭頭 (▼/▲) 切換子選單的「展開/收合」
+        const arrows = document.querySelectorAll('.top-nav .arrow');
+        arrows.forEach(function(arrow) {
+            arrow.addEventListener('click', function(e) {
+                e.stopPropagation();   // 防止事件冒泡
+                e.preventDefault();    // 防止任何預設行為（如有）
+                
+                const parentDropdown = this.parentElement;
+                if (parentDropdown) {
+                    // 切換 .open 類別
+                    parentDropdown.classList.toggle('open');
+                    
+                    // ⚠️ 額外保障：直接控制子選單的顯示，確保與 .open 同步
+                    const subMenu = parentDropdown.querySelector('.dropdown-menu');
+                    if (subMenu) {
+                        if (parentDropdown.classList.contains('open')) {
+                            subMenu.style.display = 'block';
+                        } else {
+                            subMenu.style.display = 'none';
+                        }
+                    }
+                }
+            });
+        });
+
+        // 3. (手機版) 點擊選單外空白處可關閉選單 (提升體驗)
+        document.addEventListener('click', function(e) {
+            if (window.innerWidth <= 768) {
+                const nav = document.getElementById('topNav');
+                const hamburger = document.getElementById('hamburgerBtn');
+                if (nav && nav.classList.contains('active')) {
+                    if (!nav.contains(e.target) && !hamburger.contains(e.target)) {
+                        nav.classList.remove('active');
+                    }
+                }
+            }
+        });
+
+        // 4. (手機版) 點擊父層連結（如「最新消息」文字）不跳轉，只切換選單
+        //    但若希望點擊文字也跳轉，請將此區塊註解或刪除
+        const dropdownLinks = document.querySelectorAll('.top-nav .dropdown > a');
+        dropdownLinks.forEach(function(link) {
+            link.addEventListener('click', function(e) {
+                if (window.innerWidth <= 768) {
+                    // 手機版：點擊父層連結時，切換子選單（不跳轉）
+                    e.preventDefault();
+                    const parentDropdown = this.parentElement;
+                    if (parentDropdown) {
+                        parentDropdown.classList.toggle('open');
+                        const subMenu = parentDropdown.querySelector('.dropdown-menu');
+                        if (subMenu) {
+                            if (parentDropdown.classList.contains('open')) {
+                                subMenu.style.display = 'block';
+                            } else {
+                                subMenu.style.display = 'none';
+                            }
+                        }
+                    }
+                }
+                // 電腦版不干擾（讓它正常跳轉）
+            });
+        });
+
+    })();
+</script>
+
+</body>
+</html>
