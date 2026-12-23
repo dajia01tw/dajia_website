@@ -9,7 +9,7 @@ category: 勞健保專區
 tags: ["勞保", "健保", "勞退", "保費分擔表", "受僱者適用"]
 author: 大佳稅務記帳士事務所
 # ===== 選填欄位 =====
-#pinned: 1
+pinned: 1
 ---
 
 ## 您需要的重要訊息
@@ -29,21 +29,21 @@ author: 大佳稅務記帳士事務所
     <th rowspan="2">級數</th>
     <th rowspan="2">投保級距</th>
     <th colspan="2">勞保費（含就保費） 不含「職業險費用」</th>
-    <th style="background-color: yellow;">工資墊償基金</th>
+    <th>工資墊償基金</th>
     <th colspan="2">健保費</th>
-    <th style="background-color: yellow;">勞工退休金</th>
+    <th>勞工退休金</th>
     <th colspan="2">勞健保及勞退負擔費用合計</th>
     <th rowspan="2">備註</th>
   </tr>
   <tr>
     <th>勞工負擔</th>
-    <th style="background-color: yellow;">雇主負擔</th>
-    <th style="background-color: yellow;">雇主負擔</th>
+    <th>雇主負擔</th>
+    <th>雇主負擔</th>
     <th>勞工負擔</th>
-    <th style="background-color: yellow;">雇主負擔</th>
-    <th style="background-color: yellow;">雇主負擔</th>
+    <th>雇主負擔</th>
+    <th>雇主負擔</th>
     <th>勞工負擔</th>
-    <th style="background-color: yellow;">雇主負擔</th>
+    <th>雇主負擔</th>
   </tr>
 </thead>
 <tbody>
