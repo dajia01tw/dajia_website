@@ -27,7 +27,7 @@ author: 大佳稅務記帳士事務所
 - 停業期最長為1年，期限屆滿可以視情況選擇展延或復業
 - 復業也是要申請的，需於復業後15日內申請復業登記
 
-![停業期間未依規定辦理結算申報收到國稅局的滯報通知。](./images/company-reg-30-declare-business-income-tax-during-suspension.jpg)
+![停業期間未依規定辦理結算申報收到國稅局的滯報通知。](./images/company-reg-24-declare-business-income-tax-during-suspension.jpg)
 
 ↑ 圖示為停業期間未依規定辦理結算申報收到國稅局的滯報通知（停業仍需申報營所稅）。
 
@@ -45,7 +45,7 @@ author: 大佳稅務記帳士事務所
 - 應於45日內完成決算申報
 - 應於清算結束之日起30日內辦理清算申報。
 
-![結束公司不再經營時，可以與股東商量考慮解散公司。](./images/company-reg-30-company-dissolution-notice.jpg)
+![結束公司不再經營時，可以與股東商量考慮解散公司。](./images/company-reg-24-company-dissolution-notice.jpg)
 
 ↑ 圖示為公司登記機關核發之解散核准公文。
 
@@ -73,7 +73,7 @@ author: 大佳稅務記帳士事務所
    - 公司財產顯著不足抵償負債：面臨嚴重虧損或破產邊緣
    - 其他重大事由：依公司法相關規定，法院審酌後認為有解散必要。
 
-![因自行停止營業6個月以上,以至於遭公司登記機關命令解散,圖為公示登記資料。](./images/company-reg-30-order-to-dissolution-in-public-information.jpg)
+![因自行停止營業6個月以上,以至於遭公司登記機關命令解散,圖為公示登記資料。](./images/company-reg-24-order-to-dissolution-in-public-information.jpg)
 
 ↑ 圖示為因自行停止營業6個月以上，以至於遭公司登記機關命令解散之公示登記資料。
 
