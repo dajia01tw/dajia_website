@@ -1,0 +1,64 @@
+大佳稅務記帳士事務所｜官網文章檢核報告 V1.0.0
+產生時間（UTC）：2026-12-31T13:09:09.182Z
+注意：本工具不修改網站、文章或圖片；不檢查外部網站可用性、網頁錨點、轉址、法規時效或搜尋排名。
+掃描 166 篇；索引 166 篇；略過 0 篇；圖片 113 個。
+錯誤 0 項、警告 0 項、提醒 22 項。
+
+=== 建議下一個流水號（保守避開可能預留的圖片編號） ===
+tax-news：tax-news-020-（僅文章：020；已索引 19 篇）
+firm-news：firm-news-011-（僅文章：011；已索引 10 篇）
+company-reg：company-reg-029-（僅文章：029；已索引 28 篇）
+accounting：accounting-037-（僅文章：037；已索引 36 篇）
+tax-consult：tax-consult-036-（僅文章：036；已索引 35 篇）
+labor-ins：labor-ins-021-（僅文章：021；已索引 20 篇）
+licensed-business：licensed-business-010-（僅文章：010；已索引 8 篇）
+foreign-invest：foreign-invest-006-（僅文章：006；已索引 5 篇）
+addr-rental：addr-rental-006-（僅文章：006；已索引 5 篇）
+
+=== 檢核明細 ===
+[INFO / SELF_LINK] accounting-24.md
+  正文連回自身文章：./accounting-24.html；視需要保留或移除。
+[INFO / SELF_LINK] accounting-25.md
+  正文連回自身文章：./accounting-25.html；視需要保留或移除。
+[INFO / SELF_LINK] accounting-26.md
+  正文連回自身文章：./accounting-26.html；視需要保留或移除。
+[INFO / SELF_LINK] accounting-27.md
+  正文連回自身文章：./accounting-27.html；視需要保留或移除。
+[INFO / SELF_LINK] accounting-28.md
+  正文連回自身文章：./accounting-28.html；視需要保留或移除。
+[INFO / SELF_LINK] accounting-29.md
+  正文連回自身文章：./accounting-29.html；視需要保留或移除。
+[INFO / SELF_LINK] accounting-34.md
+  正文連回自身文章：./accounting-34.html；視需要保留或移除。
+[INFO / SELF_LINK] accounting-35.md
+  正文連回自身文章：./accounting-35.html；視需要保留或移除。
+[INFO / SELF_LINK] accounting-36.md
+  正文連回自身文章：./accounting-36.html；視需要保留或移除。
+[INFO / SELF_LINK] company-reg-21.md
+  正文連回自身文章：./company-reg-21.html；視需要保留或移除。
+[INFO / SELF_LINK] company-reg-22.md
+  正文連回自身文章：./company-reg-22.html；視需要保留或移除。
+[INFO / SELF_LINK] company-reg-23.md
+  正文連回自身文章：./company-reg-23.html；視需要保留或移除。
+[INFO / SELF_LINK] company-reg-25.md
+  正文連回自身文章：./company-reg-25.html；視需要保留或移除。
+[INFO / SELF_LINK] labor-ins-15.md
+  正文連回自身文章：./labor-ins-15.html；視需要保留或移除。
+[INFO / SELF_LINK] tax-consult-23.md
+  正文連回自身文章：./tax-consult-23.html；視需要保留或移除。
+[INFO / SELF_LINK] tax-consult-28.md
+  正文連回自身文章：./tax-consult-28.html；視需要保留或移除。
+[INFO / SELF_LINK] tax-consult-29.md
+  正文連回自身文章：./tax-consult-29.html；視需要保留或移除。
+[INFO / SELF_LINK] tax-consult-30.md
+  正文連回自身文章：./tax-consult-30.html；視需要保留或移除。
+[INFO / SELF_LINK] tax-consult-31.md
+  正文連回自身文章：./tax-consult-31.html；視需要保留或移除。
+[INFO / SELF_LINK] tax-consult-33.md
+  正文連回自身文章：./tax-consult-33.html；視需要保留或移除。
+[INFO / SELF_LINK] tax-consult-34.md
+  正文連回自身文章：./tax-consult-34.html；視需要保留或移除。
+[INFO / SELF_LINK] tax-consult-35.md
+  正文連回自身文章：./tax-consult-35.html；視需要保留或移除。
+
+ERROR：優先處理；WARNING：建議確認；INFO：供管理參考。

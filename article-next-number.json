@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "toolVersion": "1.0.0",
+  "generatedAt": "2026-12-31T13:09:09.182Z",
+  "summary": {
+    "scannedMdCount": 166,
+    "indexedCount": 166,
+    "skippedCount": 0,
+    "imageFileCount": 113,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 22
+  },
+  "categories": {
+    "tax-news": {
+      "category": "稅務新聞",
+      "indexedArticleCount": 19,
+      "maxExistingNumber": 19,
+      "nextAfterArticles": 20,
+      "orphanImageNumbers": [],
+      "manuallyReservedNumbers": [],
+      "nextRecommended": 20,
+      "nextPrefix": "tax-news-020-"
+    },
+    "firm-news": {
+      "category": "本所公告",
+      "indexedArticleCount": 10,
+      "maxExistingNumber": 10,
+      "nextAfterArticles": 11,
+      "orphanImageNumbers": [],
+      "manuallyReservedNumbers": [],
+      "nextRecommended": 11,
+      "nextPrefix": "firm-news-011-"
+    },
+    "company-reg": {
+      "category": "公司設立/變更登記",
+      "indexedArticleCount": 28,
+      "maxExistingNumber": 28,
+      "nextAfterArticles": 29,
+      "orphanImageNumbers": [],
+      "manuallyReservedNumbers": [],
+      "nextRecommended": 29,
+      "nextPrefix": "company-reg-029-"
+    },
+    "accounting": {
+      "category": "帳務處理",
+      "indexedArticleCount": 36,
+      "maxExistingNumber": 36,
+      "nextAfterArticles": 37,
+      "orphanImageNumbers": [],
+      "manuallyReservedNumbers": [],
+      "nextRecommended": 37,
+      "nextPrefix": "accounting-037-"
+    },
+    "tax-consult": {
+      "category": "稅務申報與諮詢",
+      "indexedArticleCount": 35,
+      "maxExistingNumber": 35,
+      "nextAfterArticles": 36,
+      "orphanImageNumbers": [],
+      "manuallyReservedNumbers": [],
+      "nextRecommended": 36,
+      "nextPrefix": "tax-consult-036-"
+    },
+    "labor-ins": {
+      "category": "勞健保專區",
+      "indexedArticleCount": 20,
+      "maxExistingNumber": 20,
+      "nextAfterArticles": 21,
+      "orphanImageNumbers": [],
+      "manuallyReservedNumbers": [],
+      "nextRecommended": 21,
+      "nextPrefix": "labor-ins-021-"
+    },
+    "licensed-business": {
+      "category": "特許行業登記",
+      "indexedArticleCount": 8,
+      "maxExistingNumber": 9,
+      "nextAfterArticles": 10,
+      "orphanImageNumbers": [],
+      "manuallyReservedNumbers": [],
+      "nextRecommended": 10,
+      "nextPrefix": "licensed-business-010-"
+    },
+    "foreign-invest": {
+      "category": "外國人投資",
+      "indexedArticleCount": 5,
+      "maxExistingNumber": 5,
+      "nextAfterArticles": 6,
+      "orphanImageNumbers": [],
+      "manuallyReservedNumbers": [],
+      "nextRecommended": 6,
+      "nextPrefix": "foreign-invest-006-"
+    },
+    "addr-rental": {
+      "category": "登記地址租借/虛擬辦公室",
+      "indexedArticleCount": 5,
+      "maxExistingNumber": 5,
+      "nextAfterArticles": 6,
+      "orphanImageNumbers": [],
+      "manuallyReservedNumbers": [],
+      "nextRecommended": 6,
+      "nextPrefix": "addr-rental-006-"
+    }
+  },
+  "note": "nextRecommended 為建議值，並非鎖定或預約；正式命名前應確認最新來源及未存入 articles 的草稿。"
+}
