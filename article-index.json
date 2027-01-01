@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "toolVersion": "1.0.0",
-  "generatedAt": "2027-01-01T08:59:22.786Z",
+  "generatedAt": "2027-01-01T09:45:15.454Z",
   "siteUrl": "https://www.dajia01.com.tw",
   "description": "本機 articles/ 來源索引；網址為預期 build.js 輸出，非已上線驗證。勿將索引當作完整文章或法規查證。",
   "characterCountMethod": "正文經 marked 轉 HTML，移除標籤、註解及 script/style，解碼常見實體後統計非空白 Unicode 字元（含標點及數字）。",
@@ -9585,8 +9585,8 @@
       "pinned": 1,
       "isPinned": true,
       "url": "https://www.dajia01.com.tw/labor-ins-19.html",
-      "characterCount": 4348,
-      "estimatedReadingMinutes": 38,
+      "characterCount": 5015,
+      "estimatedReadingMinutes": 41,
       "headings": [
         {
           "level": 2,
@@ -9595,14 +9595,30 @@
         {
           "level": 2,
           "text": "116年度投保薪資與退休金+勞保+健保費分擔表，公、民營事業、機構及有一定雇主之受僱者適用。"
+        },
+        {
+          "level": 2,
+          "text": "官方資料來源"
         }
       ],
       "internalLinks": [
         "./labor-ins-01.html",
         "./accounting-19.html",
+        "./labor-ins-20.html",
         "./company-reg-22.html"
       ],
-      "externalLinks": [],
+      "externalLinks": [
+        "https://www.bli.gov.tw/0110690.html",
+        "https://www.bli.gov.tw/Files/26684",
+        "https://www.bli.gov.tw/Files/26857",
+        "https://www.bli.gov.tw/0110324.html",
+        "https://www.bli.gov.tw/0102606.htm",
+        "https://www.bli.gov.tw/0006443.html",
+        "https://www.nhi.gov.tw/ch/cp-20789-fd959-2576-1.html",
+        "https://www.bli.gov.tw/Files/26719",
+        "https://www.bli.gov.tw/0106764.html",
+        "https://www.bli.gov.tw/0007337.htm"
+      ],
       "images": [],
       "imageDetails": [],
       "checkStatus": "OK"
