@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "toolVersion": "1.0.0",
-  "generatedAt": "2026-12-31T13:09:09.182Z",
+  "generatedAt": "2027-01-01T08:59:22.786Z",
   "siteUrl": "https://www.dajia01.com.tw",
   "description": "本機 articles/ 來源索引；網址為預期 build.js 輸出，非已上線驗證。勿將索引當作完整文章或法規查證。",
   "characterCountMethod": "正文經 marked 轉 HTML，移除標籤、註解及 script/style，解碼常見實體後統計非空白 Unicode 字元（含標點及數字）。",
   "summary": {
-    "scannedMdCount": 166,
-    "indexedCount": 166,
+    "scannedMdCount": 167,
+    "indexedCount": 167,
     "skippedCount": 0,
-    "imageFileCount": 113,
+    "imageFileCount": 114,
     "errorCount": 0,
     "warningCount": 0,
     "infoCount": 22
@@ -58,13 +58,13 @@
     },
     "accounting": {
       "category": "帳務處理",
-      "indexedArticleCount": 36,
-      "maxExistingNumber": 36,
-      "nextAfterArticles": 37,
+      "indexedArticleCount": 37,
+      "maxExistingNumber": 37,
+      "nextAfterArticles": 38,
       "orphanImageNumbers": [],
       "manuallyReservedNumbers": [],
-      "nextRecommended": 37,
-      "nextPrefix": "accounting-037-"
+      "nextRecommended": 38,
+      "nextPrefix": "accounting-038-"
     },
     "tax-consult": {
       "category": "稅務申報與諮詢",
@@ -3669,6 +3669,88 @@
         {
           "src": "./images/accounting-36-shareholder-loans-to-company.jpg",
           "alt": "股東提供借款給公司作為營運資金的會計及稅務處理示意圖"
+        }
+      ],
+      "checkStatus": "OK"
+    },
+    {
+      "fileName": "accounting-037-shopee-affiliate-expenses.md",
+      "articleId": "accounting-037",
+      "number": 37,
+      "filenameConvention": "current",
+      "categorySlug": "accounting",
+      "category": "帳務處理",
+      "categoryRaw": "帳務處理",
+      "title": "蝦皮聯盟行銷有哪些費用可以報帳？商品開箱、攝影器材及軟體費用",
+      "description": "經營蝦皮聯盟行銷，購買開箱商品、相機、手機、電腦及剪輯軟體等支出，可以列為公司或行號的營業費用嗎？本文整理常見費用認列方式、固定資產折舊、私人消費區分及報帳憑證注意事項，協助蝦皮分潤推廣者建立正確的記帳報稅觀念。",
+      "tags": [
+        "蝦皮聯盟行銷報帳",
+        "蝦皮分潤費用",
+        "蝦皮分潤報稅",
+        "商品開箱費用",
+        "攝影器材報帳",
+        "內容創作者報稅",
+        "軟體訂閱費用",
+        "聯盟行銷記帳"
+      ],
+      "date": "2027-01-01",
+      "author": "大佳稅務記帳士事務所",
+      "pinned": null,
+      "isPinned": false,
+      "url": "https://www.dajia01.com.tw/accounting-037-shopee-affiliate-expenses.html",
+      "characterCount": 2942,
+      "estimatedReadingMinutes": 13,
+      "headings": [
+        {
+          "level": 2,
+          "text": "一、蝦皮聯盟行銷有哪些常見費用可以報帳？"
+        },
+        {
+          "level": 2,
+          "text": "二、為了拍攝開箱影片而購買的商品，可以報帳嗎？"
+        },
+        {
+          "level": 2,
+          "text": "三、購買相機、手機及電腦，可以一次列為費用嗎？"
+        },
+        {
+          "level": 2,
+          "text": "四、剪輯軟體、AI 工具及國外軟體訂閱費可以報帳嗎？"
+        },
+        {
+          "level": 2,
+          "text": "五、發票有打統一編號，就一定可以報帳嗎？"
+        },
+        {
+          "level": 2,
+          "text": "六、費用越多，繳納的稅金就越少嗎？"
+        },
+        {
+          "level": 2,
+          "text": "七、蝦皮聯盟行銷推廣者應該保留哪些帳務資料？"
+        },
+        {
+          "level": 2,
+          "text": "八、記帳士事務所的專業建議"
+        },
+        {
+          "level": 2,
+          "text": "延伸閱讀"
+        }
+      ],
+      "internalLinks": [
+        "./company-reg-028-shopee-affiliate.html",
+        "./tax-consult-35.html",
+        "./tax-consult-31.html"
+      ],
+      "externalLinks": [],
+      "images": [
+        "./images/accounting-037-shopee-affiliate-expenses.webp"
+      ],
+      "imageDetails": [
+        {
+          "src": "./images/accounting-037-shopee-affiliate-expenses.webp",
+          "alt": "蝦皮聯盟行銷創作者拍攝商品開箱影片，會計人員協助整理攝影設備及報帳憑證"
         }
       ],
       "checkStatus": "OK"

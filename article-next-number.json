@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "toolVersion": "1.0.0",
-  "generatedAt": "2026-12-31T13:09:09.182Z",
+  "generatedAt": "2027-01-01T08:59:22.786Z",
   "summary": {
-    "scannedMdCount": 166,
-    "indexedCount": 166,
+    "scannedMdCount": 167,
+    "indexedCount": 167,
     "skippedCount": 0,
-    "imageFileCount": 113,
+    "imageFileCount": 114,
     "errorCount": 0,
     "warningCount": 0,
     "infoCount": 22
@@ -44,13 +44,13 @@
     },
     "accounting": {
       "category": "帳務處理",
-      "indexedArticleCount": 36,
-      "maxExistingNumber": 36,
-      "nextAfterArticles": 37,
+      "indexedArticleCount": 37,
+      "maxExistingNumber": 37,
+      "nextAfterArticles": 38,
       "orphanImageNumbers": [],
       "manuallyReservedNumbers": [],
-      "nextRecommended": 37,
-      "nextPrefix": "accounting-037-"
+      "nextRecommended": 38,
+      "nextPrefix": "accounting-038-"
     },
     "tax-consult": {
       "category": "稅務申報與諮詢",
