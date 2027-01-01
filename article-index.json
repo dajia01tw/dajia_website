@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "toolVersion": "1.0.0",
-  "generatedAt": "2027-01-01T09:45:15.454Z",
+  "generatedAt": "2027-01-01T13:14:42.920Z",
   "siteUrl": "https://www.dajia01.com.tw",
   "description": "本機 articles/ 來源索引；網址為預期 build.js 輸出，非已上線驗證。勿將索引當作完整文章或法規查證。",
   "characterCountMethod": "正文經 marked 轉 HTML，移除標籤、註解及 script/style，解碼常見實體後統計非空白 Unicode 字元（含標點及數字）。",
   "summary": {
-    "scannedMdCount": 167,
-    "indexedCount": 167,
+    "scannedMdCount": 168,
+    "indexedCount": 168,
     "skippedCount": 0,
-    "imageFileCount": 114,
+    "imageFileCount": 115,
     "errorCount": 0,
     "warningCount": 0,
     "infoCount": 22
@@ -48,13 +48,13 @@
     },
     "company-reg": {
       "category": "公司設立/變更登記",
-      "indexedArticleCount": 28,
-      "maxExistingNumber": 28,
-      "nextAfterArticles": 29,
+      "indexedArticleCount": 29,
+      "maxExistingNumber": 29,
+      "nextAfterArticles": 30,
       "orphanImageNumbers": [],
       "manuallyReservedNumbers": [],
-      "nextRecommended": 29,
-      "nextPrefix": "company-reg-029-"
+      "nextRecommended": 30,
+      "nextPrefix": "company-reg-030-"
     },
     "accounting": {
       "category": "帳務處理",
@@ -7188,6 +7188,108 @@
         {
           "src": "./images/company-reg-028-shopee-affiliate.webp",
           "alt": "蝦皮分潤收入達5萬元後，聯盟行銷推廣者諮詢公司或行號設立的示意圖"
+        }
+      ],
+      "checkStatus": "OK"
+    },
+    {
+      "fileName": "company-reg-029-capital-increase.md",
+      "articleId": "company-reg-029",
+      "number": 29,
+      "filenameConvention": "current",
+      "categorySlug": "company-reg",
+      "category": "公司設立/變更登記",
+      "categoryRaw": "公司登記",
+      "title": "有限公司如何辦理增資？增資流程、股東同意及應備文件一次搞懂",
+      "description": "有限公司增資需要全體股東同意嗎？原股東一定要按照原出資比例出資嗎？本文介紹有限公司常見增資方式、股東表決權、股權稀釋、會計師資本額查核及增資變更登記流程，協助企業主做好增資規劃。",
+      "tags": [
+        "有限公司增資",
+        "公司增資流程",
+        "有限公司增資應備文件",
+        "公司資本額變更",
+        "股東借款轉增資",
+        "現金增資",
+        "增資股東同意書",
+        "公司增資驗資"
+      ],
+      "date": "2027-01-01",
+      "author": "大佳稅務記帳士事務所",
+      "pinned": null,
+      "isPinned": false,
+      "url": "https://www.dajia01.com.tw/company-reg-029-capital-increase.html",
+      "characterCount": 2362,
+      "estimatedReadingMinutes": 11,
+      "headings": [
+        {
+          "level": 2,
+          "text": "一、公司在什麼情況下需要辦理增資？"
+        },
+        {
+          "level": 2,
+          "text": "二、有限公司增資，需要全體股東同意嗎？"
+        },
+        {
+          "level": 2,
+          "text": "三、有限公司有哪些增資方式？"
+        },
+        {
+          "level": 2,
+          "text": "四、增資時，原股東一定要按照原出資比例出資嗎？"
+        },
+        {
+          "level": 3,
+          "text": "實際案例：增資後的出資比例變化"
+        },
+        {
+          "level": 2,
+          "text": "五、有限公司增資的辦理流程"
+        },
+        {
+          "level": 2,
+          "text": "六、有限公司增資需要準備哪些文件？"
+        },
+        {
+          "level": 2,
+          "text": "七、有限公司增資常見問題"
+        },
+        {
+          "level": 3,
+          "text": "一人有限公司也可以辦理增資嗎？"
+        },
+        {
+          "level": 3,
+          "text": "增資款項在完成登記後可以使用嗎？"
+        },
+        {
+          "level": 3,
+          "text": "增資款項需要開立統一發票嗎？"
+        },
+        {
+          "level": 3,
+          "text": "股東之前借給公司的錢，可以轉為資本額嗎？"
+        },
+        {
+          "level": 2,
+          "text": "八、辦理增資前，建議先做好資金及股權規劃"
+        },
+        {
+          "level": 2,
+          "text": "延伸閱讀"
+        }
+      ],
+      "internalLinks": [
+        "./company-reg-12.html",
+        "./company-reg-16.html",
+        "./accounting-36.html"
+      ],
+      "externalLinks": [],
+      "images": [
+        "./images/company-reg-029-capital-increase.webp"
+      ],
+      "imageDetails": [
+        {
+          "src": "./images/company-reg-029-capital-increase.webp",
+          "alt": "有限公司增資流程與資本額增加的商務插畫"
         }
       ],
       "checkStatus": "OK"

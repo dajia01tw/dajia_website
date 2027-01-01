@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "toolVersion": "1.0.0",
-  "generatedAt": "2027-01-01T09:45:15.454Z",
+  "generatedAt": "2027-01-01T13:14:42.920Z",
   "summary": {
-    "scannedMdCount": 167,
-    "indexedCount": 167,
+    "scannedMdCount": 168,
+    "indexedCount": 168,
     "skippedCount": 0,
-    "imageFileCount": 114,
+    "imageFileCount": 115,
     "errorCount": 0,
     "warningCount": 0,
     "infoCount": 22
@@ -34,13 +34,13 @@
     },
     "company-reg": {
       "category": "公司設立/變更登記",
-      "indexedArticleCount": 28,
-      "maxExistingNumber": 28,
-      "nextAfterArticles": 29,
+      "indexedArticleCount": 29,
+      "maxExistingNumber": 29,
+      "nextAfterArticles": 30,
       "orphanImageNumbers": [],
       "manuallyReservedNumbers": [],
-      "nextRecommended": 29,
-      "nextPrefix": "company-reg-029-"
+      "nextRecommended": 30,
+      "nextPrefix": "company-reg-030-"
     },
     "accounting": {
       "category": "帳務處理",
